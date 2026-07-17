@@ -20,7 +20,7 @@ public class ProductoService {
 
     //buscar todos
     public List<Producto> buscarTodos(){
-        return productoRepositoryImpl.listAll();
+        return productoRepositoryImpl.findAll().list();
     }
 
     //buscar por id
